@@ -7,7 +7,7 @@
 "sites":[
 {"key":"豆瓣indexs","name":"豆瓣 🔍","type":3,"indexs":1,"api":"csp_DouDouGuard","searchable":0,"changeable":0},
 //{"key":"Guazi","name":"瓜子✫","type":3,"api":"csp_GuaziAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":{"sites":"","filters":"./ext/oguazi.json"},"jar":"./omjar0715.png"},
-{"key":"Guazi","name":"瓜子✫","type":3,"api":"csp_GuaziAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"Guazi","jar":"https://boyss180.github.io/fm/omjar1204.png"},
+{"key":"Guazi","name":"瓜子(失效)","type":3,"api":"csp_GuaziAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"Guazi","jar":"https://boyss180.github.io/fm/omjar1204.png"},
 {"key":"AiGua","name":"冬瓜✫","type":3,"api":"csp_AiGuaAmns","searchable":1,"quickSearch":1,"changeable":0,"jar":"https://boyss180.github.io/fm/omjar.png"},
 {"key":"Dubk","name":"獨播庫✫","type":3,"api":"csp_DubkAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"https://boyss180.github.io/fm/ext/dubk.json","jar":"https://boyss180.github.io/fm/omjar.png"},
 {"key":"Olyy","name":"歐樂✫","type":3,"api":"csp_OlyyAmns","searchable":1,"quickSearch":1,"changeable":0,"jar":"https://boyss180.github.io/fm/omjar.png"},
